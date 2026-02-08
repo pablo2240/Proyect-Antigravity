@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "name": "Solo Secret Visual Style",
+    "version": "1.0.0",
+    "description": "Definición completa del estilo visual para mantener la consistencia en Solo Secret."
+  },
+  "theme": {
+    "mode": "dark",
+    "palette": {
+      "background": {
+        "main": "#0F0F0F",
+        "surface": "#1E1E1E",
+        "modal": "#2C2C2C"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#A0A0A0",
+        "tertiary": "#606060",
+        "placeholder": "#404040"
+      },
+      "brand": {
+        "primary": "#6C63FF",
+        "secondary": "#FF6584",
+        "gradient": "linear-gradient(135deg, #6C63FF 0%, #FF6584 100%)"
+      },
+      "status": {
+        "success": "#4CAF50",
+        "warning": "#FFC107",
+        "error": "#F44336",
+        "info": "#2196F3"
+      }
+    },
+    "typography": {
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "scale": {
+        "h1": { "size": "32px", "weight": "700", "lineHeight": "1.2" },
+        "h2": { "size": "24px", "weight": "600", "lineHeight": "1.3" },
+        "h3": { "size": "20px", "weight": "600", "lineHeight": "1.4" },
+        "body1": { "size": "16px", "weight": "400", "lineHeight": "1.5" },
+        "body2": { "size": "14px", "weight": "400", "lineHeight": "1.5" },
+        "caption": { "size": "12px", "weight": "400", "lineHeight": "1.4" },
+        "button": { "size": "14px", "weight": "600", "letterSpacing": "0.5px", "textTransform": "uppercase" }
+      }
+    },
+    "spacing": {
+      "xs": "4px",
+      "s": "8px",
+      "m": "16px",
+      "l": "24px",
+      "xl": "32px",
+      "xxl": "48px"
+    },
+    "borders": {
+      "radius": {
+        "s": "4px",
+        "m": "8px",
+        "l": "16px",
+        "full": "9999px"
+      },
+      "width": {
+        "thin": "1px",
+        "medium": "2px"
+      }
+    },
+    "shadows": {
+      "card": "0 4px 6px rgba(0, 0, 0, 0.3)",
+      "modal": "0 10px 20px rgba(0, 0, 0, 0.5)",
+      "floating": "0 8px 16px rgba(108, 99, 255, 0.2)"
+    }
+  },
+  "components": {
+    "button": {
+      "primary": {
+        "background": "brand.primary",
+        "color": "text.primary",
+        "borderRadius": "borders.radius.full",
+        "padding": "12px 24px"
+      },
+      "secondary": {
+        "background": "transparent",
+        "border": "1px solid brand.primary",
+        "color": "brand.primary",
+        "borderRadius": "borders.radius.full",
+        "padding": "12px 24px"
+      },
+      "ghost": {
+        "background": "transparent",
+        "color": "text.secondary",
+        "padding": "8px 16px"
+      }
+    },
+    "card": {
+      "background": "palette.background.surface",
+      "borderRadius": "borders.radius.m",
+      "padding": "spacing.m",
+      "shadow": "shadows.card"
+    },
+    "input": {
+      "background": "palette.background.surface",
+      "border": "1px solid palette.text.tertiary",
+      "color": "text.primary",
+      "borderRadius": "borders.radius.s",
+      "padding": "12px"
+    }
+  },
+  "animations": {
+    "duration": {
+      "fast": "150ms",
+      "normal": "300ms",
+      "slow": "500ms"
+    },
+    "easing": {
+      "standard": "cubic-bezier(0.4, 0.0, 0.2, 1)",
+      "enter": "cubic-bezier(0.0, 0.0, 0.2, 1)",
+      "exit": "cubic-bezier(0.4, 0.0, 1, 1)"
+    }
+  }
+}
